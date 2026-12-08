@@ -1,3 +1,7 @@
+---
+title: MSP
+---
+
 # Welcome to my blog!
 I'm creating this blog to share my favorite games
 
