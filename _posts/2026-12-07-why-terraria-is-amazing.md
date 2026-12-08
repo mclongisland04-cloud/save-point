@@ -1,6 +1,6 @@
 ---
-title: Why Terraria Is Amazing
-date: 12/7/2026
+title: "Why Terraria Is Amazing"
+date: 2026-12-07
 ---
 Terraria is one of those games that I can always find myself coming back to. Despite being a 2D sandbox game, there is an incredible amount of depth to it, and I feel like there is limitless fun when playing this game.
 
