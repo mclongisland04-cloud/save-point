@@ -1,7 +1,3 @@
----
-title: Mateo's Save Point
----
-
 # Welcome to my blog!
 I'm creating this blog to share my favorite games
 
